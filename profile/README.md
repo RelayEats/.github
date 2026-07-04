@@ -17,7 +17,7 @@ RelayEats is a **polyrepo microservices** system. Each service lives in its own 
 |[`relay-auth`](https://github.com/RelayEats/relay-auth)            |Authentication & JWT issuance single source of truth for credentials|✅ Deployed   |
 |[`relay-customer`](https://github.com/RelayEats/relay-customer)    |Customer profiles, addresses, and order history                       |✅ Deployed   |
 |[`relay-restaurant`](https://github.com/RelayEats/relay-restaurant)|Restaurant profiles, menus, and order management                      |✅ Deployed   |
-|[`relay-driver`](https://github.com/RelayEats/relay-driver)        |Driver profiles and delivery assignment                               |🔧 In progress|
+|[`relay-driver`](https://github.com/RelayEats/relay-driver)        |Driver profiles and delivery assignment                               |✅ Deployed|
 |[`relay-admin`](https://github.com/RelayEats/relay-admin)          |Platform administration and oversight                                 |🔧 In progress|
 
 -----
